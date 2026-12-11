@@ -1,9 +1,9 @@
 package com.serilum.breedablekillerrabbit.events;
 
 import com.serilum.breedablekillerrabbit.config.ConfigHandler;
-import com.natamus.collective.data.GlobalVariables;
-import com.natamus.collective.functions.EntityFunctions;
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.data.GlobalVariables;
+import com.serilum.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;

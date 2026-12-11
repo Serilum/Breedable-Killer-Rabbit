@@ -2,10 +2,10 @@ package com.serilum.breedablekillerrabbit;
 
 import com.serilum.breedablekillerrabbit.events.RabbitEvent;
 import com.serilum.breedablekillerrabbit.util.Reference;
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveAnimalEvents;
-import com.natamus.collective.fabric.callbacks.CollectiveEntityEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveAnimalEvents;
+import com.serilum.collective.fabric.callbacks.CollectiveEntityEvents;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents;
 import net.fabricmc.fabric.api.event.player.UseEntityCallback;
