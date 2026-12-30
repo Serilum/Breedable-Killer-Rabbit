@@ -25,6 +25,10 @@ public class ForgeRabbitEvent {
 	@SubscribeEvent
 	public static void onBaby(BabyEntitySpawnEvent e) {
 		AgeableMob child = e.getChild();
+		if (child == null) {
+			return;
+		}
+
 		Level level = child.level();
 		if (level.isClientSide()) {
 			return;
@@ -41,8 +45,8 @@ public class ForgeRabbitEvent {
 	
 	@SubscribeEvent
 	public static void onEntityInteract(PlayerInteractEvent.EntityInteractSpecific e) {
-		Level world = e.getLevel();
-		if (world.isClientSide()) {
+		Level level = e.getLevel();
+		if (level.isClientSide()) {
 			return;
 		}
 
